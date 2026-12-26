@@ -1,0 +1,18 @@
+NII bridge: volume, rate (including mix and interaction), total
+Earning assets                519.20   -367.40    151.80
+Interest-bearing demand        -3.09     83.09     80.00
+Savings and money market     -180.14     84.74    -95.40
+Certificates                    3.54     74.26     77.80
+Short-term borrowing           69.01     26.89     95.90
+Long-term debt               -131.65     62.25    -69.40
+Qualifying debt                 3.60      1.60      5.20
+Total 280.47 -34.57 245.90
+Reported PPNR change 294.20000000000005 expense excluding deposit costs change 149.39999999999986
+[100, False, 0.72, 0, 0, 2972.163, 1538.663, 107.363]
+[100, False, 0.72, 0, 0.05, 2972.163, 1464.603, 33.303]
+[100, False, 0.72, -0.1, 0, 2972.163, 1470.843, 39.543]
+[100, False, 0.72, -0.1, 0.05, 2972.163, 1396.783, -34.517]
+575585.4870513007 817765.2271696157 242179.74011831498 0.29614824899871117 0.5734271694994755
+1293073.1113778106 1645046.2907548763 351973.17937706574 0.2139594377101406 0.5193363982527996
+Increment from PD, LGD, prepayment [524230.80319059326, 226420.80859463985, 76629.45180002754]
+Six replication checks passed
